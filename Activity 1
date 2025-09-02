@@ -1,0 +1,71 @@
+1.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int i = 0;
+
+    // Print numbers from 0 to 10
+    while (i <= 10) {
+        cout << i << " ";
+        i++;
+    }
+    cout << endl;
+
+    int j = 10;
+
+    // Print numbers from 10 to 0
+    while (j >= 0) {
+        cout << j << " ";
+        j--;
+    }
+    cout << endl;
+
+    return 0;
+}
+
+2.
+
+#include <iostream>
+
+int main() {
+    int total = 0;
+    int num;
+
+    std::cout << "Enter integers (enter 0 to stop):" << std::endl;
+
+    // Read the first number
+    std::cin >> num;
+
+    // Continue reading numbers until 0 is entered
+    while (num != 0) {
+        if (num > 0) {
+            total += num;  // Add to total if it's a positive integer
+        }
+        std::cin >> num; // Read the next number
+    }
+
+    std::cout << "Sum of positive integers: " << total << std::endl;
+
+    return 0;
+}
+ 
+ 3.
+
+#include <iostream>
+
+int main() {
+  int product = 1; // Initialize product to 1 (important for multiplication)
+  int i = 1;       // Initialize counter to 1
+
+  while (i <= 5) {
+    product *= i; // Multiply product by the current value of i
+    i++;          // Increment the counter
+  }
+
+  std::cout << "Product of numbers from 1 to 5: " << product << std::endl;
+
+  return 0;
+}
+ 
