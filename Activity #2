@@ -1,0 +1,32 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+    string fullName, courseInfo, birthday, motto;
+
+    // Input Full name
+    cout << "Enter your Full name: ";
+    getline(cin, fullName);
+
+    // Input Course, Yr. & Sec.
+    cout << "Enter your Course, Yr. & Sec.: ";
+    getline(cin, courseInfo);
+
+    // Input Birthday
+    cout << "Enter your Birthday: ";
+    getline(cin, birthday);
+
+    // Input Motto/Motivation in Life
+    cout << "Enter your Motto/Motivation in Life: ";
+    getline(cin, motto);
+
+    // Output the information
+    cout << "Hi! I'm " << fullName << " of " << courseInfo << ". Welcome to Data Structures and Algorithm!" << endl;
+    cout << "My Birthday is on " << birthday << " and my motto/motivation in life is " << motto << endl;
+
+    return 0;
+}
+ 
+ 
